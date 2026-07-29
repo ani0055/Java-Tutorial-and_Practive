@@ -85,6 +85,17 @@ class SinglyLinkedList{
 
         }
     }
+
+     public Node findMid(Node head){
+        Node slow = head;
+        Node fast = head;
+        while(fast != null && fast.next != null){
+            slow = slow.next;
+            fast = fast.next.next;
+        }
+
+        return slow;
+    }
 }
 
 public class Intro {
@@ -98,7 +109,7 @@ public class Intro {
         List.InsertatEnd(21);
         List.InsertatEnd(13);
 
-        List.DeleteAt(3);
+        System.out.println(List.findMid(List.Head).data);;
 
         List.Show();
     }
